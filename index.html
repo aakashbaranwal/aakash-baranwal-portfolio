@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Tell the browser that this is an HTML5 document. -->
+<html lang="en">
+<!-- Start the document metadata. -->
+<head>
+  <!-- Use UTF-8 so punctuation and typography remain correct. -->
+  <meta charset="utf-8">
+  <!-- Make the layout responsive on desktop, tablet, and mobile. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- JavaScript replaces this empty fallback with the configured title. -->
+  <title></title>
+  <!-- JavaScript replaces this empty fallback with the configured description. -->
+  <meta name="description" content="">
+  <!-- Keep the browser chrome aligned with the dark cinematic experience. -->
+  <meta name="theme-color" content="#05070a">
+  <!-- Load the complete visual system. -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<!-- Start the visible application. -->
+<body>
+  <!-- JavaScript fills this skip link from the central configuration. -->
+  <a class="skip-link" href="#impact" data-skip-link></a>
+  <!-- The floating navigation is populated entirely from content.js. -->
+  <header class="site-nav" id="site-nav">
+    <!-- Keep the navigation inside the same grid used by the content. -->
+    <div class="nav-inner">
+      <!-- The brand is populated from configuration. -->
+      <a class="nav-brand" href="#top" data-brand data-magnetic="brand"></a>
+      <!-- Use semantic navigation for accessibility and keyboard navigation. -->
+      <nav data-primary-nav data-magnetic-group>
+        <!-- Navigation items are generated from the configuration array. -->
+        <div class="nav-links" data-nav-links></div>
+      </nav>
+    </div>
+  </header>
+  <!-- Start the single-page portfolio narrative. -->
+  <main id="top">
+    <!-- The hero uses a long scroll runway to convert page movement into a frame timeline. -->
+    <section class="hero-scroll" id="hero" data-hero-section>
+      <!-- Keep the cinematic canvas fixed while the visitor scrubs through the sequence. -->
+      <div class="hero-sticky">
+        <!-- Draw exactly one Earth frame at a time for deterministic scroll control. -->
+        <img class="hero-canvas hero-frame-image" id="hero-frame-image" src="frames/frame-0001.jpg" alt="" aria-hidden="true"><canvas class="hero-canvas hero-canvas-layer" id="hero-canvas" aria-hidden="true"></canvas>
+        <!-- Add a restrained readability treatment without altering the supplied Earth artwork. -->
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <!-- Render all hero copy as HTML so it is crisp, searchable, editable, and accessible. -->
+        <div class="hero-copy" data-hero-copy></div>
+        <!-- Intentionally leave the generated Flow location text out of the hero because its convergence point is not geographically accurate for Hyderabad. -->
+        <div class="hero-location" data-hero-location aria-hidden="true"></div>
+        <!-- Render the scroll cue from configuration. -->
+        <div class="hero-scroll-cue" data-scroll-cue></div>
+        <!-- Show a subtle progress line to make the scroll interaction legible. -->
+        <div class="hero-progress" aria-hidden="true"><span data-progress-bar></span></div>
+      </div>
+    </section>
+    <!-- Render the measurable impact narrative from configuration. -->
+    <section class="section impact-section" id="impact" data-section="impact"></section>
+    <!-- Render the selected systems portfolio from configuration. -->
+    <section class="section systems-section" id="systems" data-section="systems"></section>
+    <!-- Render the main career history from configuration. -->
+    <section class="section experience-section" id="experience" data-section="experience"></section>
+    <!-- Render the early-career engineering history from configuration. -->
+    <section class="section early-section" id="early" data-section="earlyWork"></section>
+    <!-- Render awards and recognition from configuration. -->
+    <section class="section recognition-section" id="recognition" data-section="recognition"></section>
+    <!-- Render achievements and community contribution from configuration. -->
+    <section class="section achievements-section" id="achievements" data-section="achievements"></section>
+    <!-- Render the expanded technology capability map from configuration. -->
+    <section class="section capabilities-section" id="capabilities" data-section="capabilities"></section>
+    <!-- Render certifications and the three supplied skill badges from configuration. -->
+    <section class="section proof-section" id="proof" data-section="proof"></section>
+    <!-- Render the poetry collection as the human/creative counterpoint to the engineering story. -->
+    <section class="creative-section" id="creative" data-section="creative"></section>
+    <!-- Render the final contact CTA from configuration. -->
+    <section class="contact-section" id="contact" data-section="contact"></section>
+  </main>
+  <!-- Render footer copy entirely from configuration. -->
+  <footer class="site-footer" data-footer></footer>
+  <!-- Load every user-facing string before the renderer starts. -->
+  <script src="content.js"></script>
+  <!-- Load the rendering and scroll-animation engine after configuration exists. -->
+  <script src="app.js" defer></script>
+</body>
+</html>
